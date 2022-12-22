@@ -6,12 +6,12 @@
 -- | -- | -- | -- | -- | --
 Activity - 3 : Morphological Chart
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
-1 | Solenoid |   |   |   |  
-2 | Power supply |   |   |   |  
+1 | Solenoid |  AC laminated |  DC laminated |  linear |push & pull
+2 | Power supply | adapter  | battery  |solar   | usb 
 3 | Controlling the bot | Automated | Manual | A.I | Android
 4 | Materials used |   |   |   |  
 5 | storage | memory card | cloud storage | hard drive | digital library
-6 | instruments |   |   |   |  
+6 | instruments |  drum |  steel plate |  guitar |  tabla
 7 | range of sound | 1 mt | 2 mts | 3 mts | 4 mts
 ***
 
