@@ -6,7 +6,7 @@
 -- | -- | -- | -- | -- | --
 Activity - 3 : Morphological Chart
 Serial No. | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
-1 | Solenoid |  AC laminated | |  DC laminated |  linear |push & pull|
+1 | Solenoid |  AC laminated |   DC laminated |  linear |push & pull|
 2 | Power supply | adapter  | battery  |solar   | usb 
 3 | Controlling the bot | Automated | Manual | A.I | Android
 4 | Materials used |  wood |foam sheet   |   aluminium|  
