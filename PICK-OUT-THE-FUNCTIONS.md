@@ -1,0 +1,17 @@
+<html>
+<body>
+<!--StartFragment-->
+
+S.NO | FUNCTIONS
+-- | --
+1 | DISPLAY NUMBER OF BEATS AVAILABLE
+2 | DISPLAY NUMBER OF BEATS AVAILABLE
+3 | RECIEVEING USER INPUT
+4 | DISPLAY PLAY MINIMUM OF 5 TUNES
+
+
+
+
+<!--EndFragment-->
+</body>
+</html>
