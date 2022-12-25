@@ -6,8 +6,8 @@ S.NO | CONSTRAINTS
 -- | --
 1 | Product should be about 1 kg
 2 | Cost should be priced in range of rs.5000/-
-3 | The product should be built in 1 month
-4 | easily available materials should be used
+3 | The product should be built in 2 month
+4 | Easily available materials should be used
 5 | It should play more than one song(min 5 songs)
 6 | Solenoid should be used
 
