@@ -1,1 +1,2 @@
+
 #  Design a semiautomatic machine, which should be able to play music on the user input. The bot should display function and provide 5 music options to user to select and the bot needs to play the same. It should be able to play at least 2 instruments (Drum and Plates) and minimum 5 tunes, budget should not exceed Rs.5000 /-. The bot should weigh around 1 kg. 
