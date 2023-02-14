@@ -21,6 +21,16 @@ I = 30150*1.2= 36,180 mA = 36.180 A
 
 TIME =1 hr
 
-battery required = 36.180 * 1 =36.180 Ah
+BATTERY REQUIRED = 36.180 * 1 =36.180 Ah
 
-battery required = 1
+BATTERY REQUIRED = 1 
+
+TORQUE =F* r =  F* D/2
+
+TORQUE= 6 * 1.5
+    = 9 Nm
+
+FORCE AND STROKE = 6N\10 mm 
+
+
+
